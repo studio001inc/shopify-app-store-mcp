@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "shopify-app-store": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/shopify-app-store-intel-api",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}
