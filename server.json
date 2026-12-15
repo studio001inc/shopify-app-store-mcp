@@ -63,6 +63,26 @@
           }
         }
       ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/shopify-app-store-intel-api",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token (Bearer auth)",
+          "value": "Bearer {apify_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_token": {
+              "description": "Apify API token from Console > Settings > API & Integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
     }
   ]
 }
