@@ -3,7 +3,7 @@
   "name": "dev.studio001/shopify-app-store-mcp",
   "title": "Shopify App Store MCP (Studio 001)",
   "description": "Shopify App Store search, app pricing plans, Built for Shopify badges and merchant reviews.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://github.com/studio001inc/shopify-app-store-mcp",
   "icons": [
     {
@@ -53,26 +53,6 @@
           "description": "Apify API token (Bearer auth). Not needed to list tools; needed to run the Actor, which bills your Apify account.",
           "value": "Bearer {apify_token}",
           "isRequired": false,
-          "isSecret": true,
-          "variables": {
-            "apify_token": {
-              "description": "Apify API token from Console > Settings > API & Integrations",
-              "isRequired": true,
-              "isSecret": true
-            }
-          }
-        }
-      ]
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://mcp.apify.com/?tools=fetch-actor-details,studio001/shopify-app-store-intel-api",
-      "headers": [
-        {
-          "name": "Authorization",
-          "description": "Apify API token (Bearer auth)",
-          "value": "Bearer {apify_token}",
-          "isRequired": true,
           "isSecret": true,
           "variables": {
             "apify_token": {
