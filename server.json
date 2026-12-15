@@ -1,0 +1,68 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.studio001/shopify-app-store-mcp",
+  "title": "Shopify App Store MCP (Studio 001)",
+  "description": "Shopify App Store search, app pricing plans, Built for Shopify badges and merchant reviews.",
+  "version": "1.1.0",
+  "websiteUrl": "https://github.com/studio001inc/shopify-app-store-mcp",
+  "icons": [
+    {
+      "src": "https://studio001.dev/assets/studio001-icon-96-dark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ],
+      "theme": "dark"
+    },
+    {
+      "src": "https://studio001.dev/assets/studio001-icon-96-light.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ],
+      "theme": "light"
+    },
+    {
+      "src": "https://studio001.dev/assets/studio001-mark-dark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "dark"
+    },
+    {
+      "src": "https://studio001.dev/assets/studio001-mark-light.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "light"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/studio001inc/shopify-app-store-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shopify-app-store-mcp.studio001.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token (Bearer auth). Not needed to list tools; needed to run the Actor, which bills your Apify account.",
+          "value": "Bearer {apify_token}",
+          "isRequired": false,
+          "isSecret": true,
+          "variables": {
+            "apify_token": {
+              "description": "Apify API token from Console > Settings > API & Integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
