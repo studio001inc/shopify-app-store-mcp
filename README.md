@@ -137,7 +137,7 @@ Live Apify Store pricing comparison (audited continuously from the anonymous Sto
 
 ## More Studio 001 MCP Tools & Workflows
 
-- **All 55 Studio 001 Actors in one MCP URL (E-Commerce + SaaS + B2B + Finance):** [`studio001inc/studio001-agent-tools`](https://github.com/studio001inc/studio001-agent-tools)
+- **All Studio 001 Actors in one MCP URL (E-Commerce + SaaS + B2B + Finance):** [`studio001inc/studio001-agent-tools`](https://github.com/studio001inc/studio001-agent-tools)
 - **Live honest price comparison & interactive MCP config builder:** [studio001inc.github.io/studio001-agent-tools](https://studio001inc.github.io/studio001-agent-tools/)
 - **Apify Storefront (Shopify App Store Actor):** [apify.com/studio001/shopify-app-store-intel-api](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)
 - **TikTok Shop US MCP Server:** [`studio001inc/tiktok-shop-us-mcp`](https://github.com/studio001inc/tiktok-shop-us-mcp)
