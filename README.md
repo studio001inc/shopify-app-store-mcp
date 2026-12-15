@@ -1,13 +1,13 @@
 # Shopify App Store MCP Server
 
 [![Apify Store](https://img.shields.io/badge/Apify%20Store-shopify--app--store--intel--api-00aa5b)](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)
-[![Pricing](https://img.shields.io/badge/Pay--Per--Event-%241.50%20Gold%20%2F%20%242.20%20Free%20per%201K-blue)](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)
+[![Pricing](https://img.shields.io/badge/Pay--Per--Event-%240.75%20Gold%20%2F%20%240.99%20Free%20per%201K-blue)](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)
 [![Transport](https://img.shields.io/badge/MCP-Streamable%20HTTP-purple)](https://mcp.apify.com/?tools=fetch-actor-details,studio001/shopify-app-store-intel-api)
 [![License: MIT](https://img.shields.io/badge/License-MIT-gray)](./LICENSE)
 
 Connect **Claude Code, Claude Desktop, Cursor, VS Code, or Windsurf** directly to live **Shopify App Store (`apps.shopify.com`)** search rankings, category catalogs, structured pricing plans, `Built for Shopify` badges, developer metadata, and paginated merchant reviews with developer replies over a single Streamable HTTP MCP URL — no login, `$0.00` proxy cost, and zero headless browsers (`256 MB` pure HTTP/2 SSR vs `2–4 GB` Playwright scrapers).
 
-Powered by **[`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)** on Apify (`$1.50/1K` Gold · `$2.20/1K` Free per app · `$0.40/1K` Gold / `$0.60/1K` Free per review · `$0.00005` start fee · `$0` on 404/WAF blocks · hard `maxTotalChargeUsd` spend cap).
+Powered by **[`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)** on Apify (`$0.75/1K` Gold · `$0.99/1K` Free per app · `$0.40/1K` Gold / `$0.60/1K` Free per review · `$0.00005` start fee · `$0` on 404/WAF blocks · hard `maxTotalChargeUsd` spend cap).
 
 ---
 
@@ -126,10 +126,10 @@ Live Apify Store pricing comparison (audited continuously from the anonymous Sto
 
 | Scraper / API | Free Tier / 1K | Gold Tier / 1K | Start Fee | Scope & Honest Trade-off |
 |---|---:|---:|---:|---|
-| **[`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)** | **$2.20** | **$1.50** | **$0.00005** | `256 MB` pure HTTP/2 SSR (`$0.00` proxy cost, 5.27s verified benchmark), structured `pricingPlans[]`, scoped `builtForShopify`, cross-target deduplication, reviews at `$0.60/$0.40 per 1K`, `$0` on 404/WAF blocks. Newer listing (`users30d` still growing). |
-| `fatihtahta/shopify-app-store-scraper` | $1.99 | $1.49 | none | Slightly lower per-app price (`$0.01–$0.21/1K` less) and more established (`12` 30d users, `5.0/5` rating). |
-| `scrapewise/shopify-app-store-stats` | $2.00 | $1.70 | $0.005 | Slightly cheaper on Free tier (`$2.00`), higher on Gold (`$1.70`) + `$0.005` start fee; more established (`25` 30d users). |
-| `alwaysprimedev/shopify-app-store-scraper` | $50.00 | $2.50 | $0.00005 | Most established user base (`72` 30d users), built for delta-tracking, but steep `$50/1K` Free tier (`22x` higher than ours) and `$2.50/1K` Gold. |
+| **[`studio001/shopify-app-store-intel-api`](https://apify.com/studio001/shopify-app-store-intel-api?fpr=fp2m8h)** | **$0.99** | **$0.75** | **$0.00005** | `256 MB` pure HTTP/2 SSR (`$0.00` proxy cost, 5.27s verified benchmark), structured `pricingPlans[]`, scoped `builtForShopify`, cross-target deduplication, reviews at `$0.60/$0.40 per 1K`, `$0` on 404/WAF blocks. Newer listing (`users30d` still growing). |
+| `fatihtahta/shopify-app-store-scraper` | $1.99 | $1.49 | none | Higher per-app price (`$0.74–$1.00/1K` more) but more established (`12` 30d users, `5.0/5` rating). |
+| `scrapewise/shopify-app-store-stats` | $2.00 | $1.70 | $0.005 | Higher on both tiers (`$2.00` Free, `$1.70` Gold) + `$0.005` start fee; more established (`25` 30d users). |
+| `alwaysprimedev/shopify-app-store-scraper` | $50.00 | $2.50 | $0.00005 | Most established user base (`72` 30d users), built for delta-tracking, but steep `$50/1K` Free tier (`50x` higher than ours) and `$2.50/1K` Gold. |
 
 > **Spend safety:** Every run supports `maxTotalChargeUsd` so an AI agent loop, VC niche scan, or scheduled competitor monitor can never exceed your budget.
 
